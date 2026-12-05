@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Stickman 3D Short</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { width: 100%; height: 100%; background: #000; overflow: hidden; display: flex; align-items: center; justify-content: center; }
+    #wrap { position: relative; height: 100vh; aspect-ratio: 9 / 16; max-width: 100vw; overflow: hidden; }
+    #stage { width: 100%; height: 100%; display: block; }
+    #captions {
+      position: absolute; left: 6%; right: 6%; bottom: 13%; text-align: center; pointer-events: none;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      font-weight: 900; font-size: clamp(24px, 4.4vh, 54px); line-height: 1.12; color: #fff;
+      -webkit-text-stroke: 3px #000; paint-order: stroke fill;
+      text-shadow: 0 3px 0 #000, 0 6px 14px rgba(0,0,0,0.85);
+    }
+  </style>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "/node_modules/three/build/three.module.js",
+        "three/examples/jsm/": "/node_modules/three/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="wrap">
+    <canvas id="stage"></canvas>
+    <div id="captions"></div>
+  </div>
+  <script type="module" src="./film.js"></script>
+</body>
+</html>
