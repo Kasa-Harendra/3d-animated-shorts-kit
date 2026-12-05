@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "sketchfab": {
+      "command": "<PYTHON3_PATH>",
+      "args": [
+        "<PATH_TO_SKETCHFAB_SERVER_PY>"
+      ],
+      "env": {
+        "SKETCHFAB_API_KEY": "<YOUR_SKETCHFAB_API_KEY>"
+      }
+    }
+  }
+}
